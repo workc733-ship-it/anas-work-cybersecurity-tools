@@ -51,7 +51,7 @@ python authchecker_pro.py --target example.com
 
 ## 📬 Contact
 For custom tools, automation scripts, or collaboration:  
-*Email:* replace-with-your-email@example.com  
+*Email:* workc733@gmail.com
 Or send a Ko-fi message via the product pages.
 
 ---
